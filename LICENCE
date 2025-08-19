@@ -1,0 +1,63 @@
+MIT License
+
+Copyright (c) 2025 CalCryptor
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## 🔒 Additional Terms & Disclaimers
+
+### Financial Disclaimer
+CalCryptor is a **calculation tool only**. It does not provide:
+- ❌ Financial advice or investment recommendations
+- ❌ Trading signals or market predictions  
+- ❌ Guarantees on price accuracy or availability
+
+**Users must:**
+- ✅ Verify all calculations independently
+- ✅ Understand cryptocurrency market risks
+- ✅ Consult financial professionals before investing
+- ✅ Use this tool at their own responsibility
+
+### Data Sources
+- **Price data** provided by CoinGecko API and other third-party services
+- **Accuracy** and **availability** are not guaranteed
+- **Real-time** updates subject to API limitations and network conditions
+
+### Privacy & Data
+CalCryptor:
+- ✅ Operates locally in your browser
+- ✅ Does not collect or store personal data
+- ✅ Only makes API calls for price data
+- ✅ Does not track user calculations or behavior
+
+### API Usage
+Users are responsible for:
+- 📋 Complying with third-party API terms of service
+- 🔄 Understanding rate limits and restrictions
+- 💰 Any costs associated with API usage beyond free tiers
+
+### Trademark
+"CalCryptor" name and branding are protected. Commercial use requires permission.
+
+---
+
+**By using CalCryptor, you acknowledge these terms and use the software at your own
+risk.**

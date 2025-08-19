@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculatrice Crypto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+      
+        <div class="display">
+            <div class="display-text">0</div>
+        </div>
+        
+        <div class="buttons">
+            <!-- Première ligne -->
+            <button class="btn function" onclick="clearAll()">C</button>
+            <button class="btn function" onclick="toggleSign()">+/-</button>
+            <button class="btn function" onclick="inputOperator('%')">%</button>
+            <button class="btn operator" onclick="inputOperator('÷')">÷</button>
+            
+            <!-- Deuxième ligne -->
+            <button id="bitcoin" class="btn crypto" onclick="inputCryptoPrice('bitcoin')" data-crypto="bitcoin">
+            </button>
+            <button id="etherum" class="btn crypto" onclick="inputCryptoPrice('ethereum')" data-crypto="ethereum">
+            </button>
+            <button id="xrp" class="btn crypto" onclick="inputCryptoPrice('ripple')" data-crypto="ripple">
+            </button>
+            <button class="btn operator" onclick="inputOperator('×')">×</button>
+            
+            <!-- Troisième ligne -->
+            <button id="usdt" class="btn crypto" onclick="inputCryptoPrice('tether')" data-crypto="tether">
+            </button>
+            <button id="bnb" class="btn crypto" onclick="inputCryptoPrice('binancecoin')" data-crypto="binancecoin">
+            </button>
+            <button id="solana" class="btn crypto" onclick="inputCryptoPrice('solana')" data-crypto="solana"
+            </button>
+            <button class="btn operator" onclick="inputOperator('-')">-</button>
+            
+            <!-- Quatrième ligne -->
+            <button id="dogecoin" class="btn crypto" onclick="inputCryptoPrice('dogecoin')" data-crypto="dogecoin">
+            </button>
+            <button id="tao" class="btn crypto" onclick="inputCryptoPrice('bittensor')" data-crypto="bittensor">
+            </button>
+            <button id="toncoin" class="btn crypto" onclick="inputCryptoPrice('the-open-network')" data-crypto="the-open-network">
+            </button>
+            <button class="btn operator" onclick="inputOperator('+')">+</button>
+            
+           <!-- Cinquième ligne -->
+           <button class="btn number" onclick="inputNumber('7')">7</button>
+           <button class="btn number" onclick="inputNumber('8')">8</button>
+           <button class="btn number" onclick="inputNumber('9')">9</button>
+           
+           <!-- sixième ligne -->
+           <button class="btn number" onclick="inputNumber('4')">4</button>
+           <button class="btn number" onclick="inputNumber('5')">5</button>
+           <button class="btn number" onclick="inputNumber('6')">6</button>
+           
+           <!-- septième ligne -->
+           
+          <button class="btn number" onclick="inputNumber('1')">1</button>
+          <button class="btn number" onclick="inputNumber('2')">2</button>
+          <button class="btn number" onclick="inputNumber('3')">3</button>
+           
+            
+            <!-- huitième ligne -->
+            <button class="btn number zero" onclick="inputNumber('0')">0</button>
+            <button class="btn function" onclick="inputDecimal()">.</button>
+            <button id="equalsign" class="btn equals" onclick="calculate()">=</button>
+        </div>
+        
+        <!-- Indicateur de statut -->
+        <div class="status-indicator">
+            <div class="status-dot" id="statusDot"></div>
+            <span id="statusText">Connexion...</span>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
